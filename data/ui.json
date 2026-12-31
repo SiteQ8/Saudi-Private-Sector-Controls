@@ -1,0 +1,498 @@
+{
+ "title": {
+  "ar": "ضوابط الأمن السيبراني للقطاع الخاص في السعودية",
+  "en": "Saudi cybersecurity controls for the private sector"
+ },
+ "short": {
+  "ar": "ضوابط القطاع الخاص",
+  "en": "Private sector controls"
+ },
+ "edition": {
+  "ar": "الإصدار NCNICC-1:2025 من الهيئة الوطنية للأمن السيبراني",
+  "en": "Edition NCNICC-1:2025 of the National Cybersecurity Authority"
+ },
+ "ask": {
+  "ar": "كم ضابطا يلزم منشأتك؟",
+  "en": "How many controls bind your company?"
+ },
+ "lead": {
+  "ar": "اكتب عدد الموظفين والإيراد، فتعرف فئتك والضوابط الملزمة لك.",
+  "en": "Enter your staff and revenue to see your category and the controls that bind you."
+ },
+ "employees": {
+  "ar": "الموظفون بدوام كامل",
+  "en": "Full-time employees"
+ },
+ "revenue": {
+  "ar": "الإيراد السنوي بملايين الريالات",
+  "en": "Yearly revenue, SAR million"
+ },
+ "critical": {
+  "ar": "نملك بنية تحتية وطنية حساسة أو نشغلها أو نستضيفها",
+  "en": "We own, run or host critical national infrastructure"
+ },
+ "s_unknown": {
+  "ar": "أدخل أحد الرقمين لتعرف فئتك.",
+  "en": "Enter either figure to see your category."
+ },
+ "s_half": {
+  "ar": "هذا الرقم وحده لا يكفي، فأدخل الرقم الآخر.",
+  "en": "This figure alone does not settle it. Enter the other one."
+ },
+ "s_A": {
+  "ar": "الفئة أ، جهة كبيرة",
+  "en": "Category A, a large entity"
+ },
+ "s_B": {
+  "ar": "الفئة ب، جهة صغيرة أو متوسطة",
+  "en": "Category B, a small or medium entity"
+ },
+ "s_none": {
+  "ar": "لا تلزمك هذه الضوابط",
+  "en": "These controls do not bind you"
+ },
+ "s_critical": {
+  "ar": "ضوابطك هي الضوابط الأساسية",
+  "en": "Your controls are the Essential Cybersecurity Controls"
+ },
+ "w_A_employees": {
+  "ar": "لأن عدد الموظفين يزيد على 250.",
+  "en": "Because you have more than 250 employees."
+ },
+ "w_A_revenue": {
+  "ar": "لأن الإيراد يزيد على 200 مليون ريال.",
+  "en": "Because revenue is above SAR 200 million."
+ },
+ "w_A_gap": {
+  "ar": "لا تذكر الوثيقة فئة من لديه 250 موظفا تماما، فأخذنا بالفئة الأشد، وتأكد من الهيئة.",
+  "en": "The document gives no category for exactly 250 employees. We took the stricter one, so check with the NCA."
+ },
+ "w_B_employees": {
+  "ar": "لأن عدد الموظفين بين 6 و249.",
+  "en": "Because you have between 6 and 249 employees."
+ },
+ "w_B_revenue": {
+  "ar": "لأن الإيراد بين 3 ملايين و200 مليون ريال.",
+  "en": "Because revenue is between SAR 3 million and SAR 200 million."
+ },
+ "w_micro": {
+  "ar": "المنشآت متناهية الصغر خارج نطاق الوثيقة، ويفيدك العمل بما فيها.",
+  "en": "Micro entities are outside the document. Its controls are still worth following."
+ },
+ "w_critical": {
+  "ar": "تطبق هذه الجهات الضوابط الأساسية ECC-2:2024، وسجلها الكامل في أداة روشن.",
+  "en": "These entities follow the Essential Cybersecurity Controls, ECC-2:2024. Rawshan holds their full register."
+ },
+ "open_rawshan": {
+  "ar": "افتح روشن",
+  "en": "Open Rawshan"
+ },
+ "notified": {
+  "ar": "تسري الضوابط على الجهات التي تعممها الهيئة عليها.",
+  "en": "The controls apply to the entities the NCA circulates them to."
+ },
+ "band": {
+  "ar": "الضوابط بحسب الموضوع",
+  "en": "The controls by topic"
+ },
+ "k_must": {
+  "ar": "ملزم",
+  "en": "Mandatory"
+ },
+ "k_should": {
+  "ar": "موصى به",
+  "en": "Recommended"
+ },
+ "k_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "k_partial": {
+  "ar": "مطبق جزئيا",
+  "en": "Partly met"
+ },
+ "k_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "bandnote": {
+  "ar": "كل عمود موضوع، وكل مربع ضابط.",
+  "en": "Each column is a topic and each square a control."
+ },
+ "t_controls": {
+  "ar": "الضوابط",
+  "en": "Controls"
+ },
+ "t_plan": {
+  "ar": "خطة العمل",
+  "en": "Work plan"
+ },
+ "t_docs": {
+  "ar": "المستندات",
+  "en": "Documents"
+ },
+ "t_report": {
+  "ar": "التقرير",
+  "en": "Report"
+ },
+ "t_sources": {
+  "ar": "المصادر",
+  "en": "Sources"
+ },
+ "tabs": {
+  "ar": "أقسام الأداة",
+  "en": "Sections of the tool"
+ },
+ "search": {
+  "ar": "ابحث برقم أو كلمة",
+  "en": "Search by number or word"
+ },
+ "f_must": {
+  "ar": "الملزم فقط",
+  "en": "Mandatory only"
+ },
+ "f_all": {
+  "ar": "كل الضوابط",
+  "en": "All controls"
+ },
+ "f_open": {
+  "ar": "الباقي عليك",
+  "en": "Still open"
+ },
+ "filter": {
+  "ar": "الضوابط المعروضة",
+  "en": "Controls shown"
+ },
+ "nothing": {
+  "ar": "لا توجد ضوابط بهذا الاختيار.",
+  "en": "No controls match this choice."
+ },
+ "minimum": {
+  "ar": "الحد الأدنى الذي تذكره الوثيقة، علم ما هو قائم لديك",
+  "en": "The minimum the document states. Tick what you have in place"
+ },
+ "steps": {
+  "ar": "كيف تبدأ",
+  "en": "How to start"
+ },
+ "evidence": {
+  "ar": "الأدلة",
+  "en": "Evidence"
+ },
+ "ours": {
+  "ar": "الخطوات والأدلة اقتراح منا وليست من نص الهيئة.",
+  "en": "The steps and evidence are our suggestion and not the text of the NCA."
+ },
+ "owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "ev_field": {
+  "ar": "مكان الدليل أو ملاحظة",
+  "en": "Where the evidence is, or a note"
+ },
+ "st_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "st_partial": {
+  "ar": "جزئيا",
+  "en": "Partly"
+ },
+ "st_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "st_na": {
+  "ar": "لا ينطبق",
+  "en": "Does not apply"
+ },
+ "st_open": {
+  "ar": "لم يقيم",
+  "en": "Not assessed"
+ },
+ "must": {
+  "ar": "ملزم",
+  "en": "Mandatory"
+ },
+ "should": {
+  "ar": "موصى به",
+  "en": "Recommended"
+ },
+ "page": {
+  "ar": "صفحة {n}",
+  "en": "Page {n}"
+ },
+ "conflict": {
+  "ar": "اخترت أن الضابط {c} مطبق وما زال من الحد الأدنى: {n}",
+  "en": "You marked {c} as met, but part of the minimum is still open: {n}"
+ },
+ "draft": {
+  "ar": "نزل المسودة بصيغة Word",
+  "en": "Download the draft in Word"
+ },
+ "met": {
+  "ar": "من الضوابط الملزمة مطبق",
+  "en": "of the mandatory controls met"
+ },
+ "none_must": {
+  "ar": "أدخل حجم منشأتك في الأعلى ليبدأ الحساب.",
+  "en": "Enter the size of your company above to start the count."
+ },
+ "counted": {
+  "ar": "ما لم تقيمه يحسب غير مطبق، والمطبق جزئيا يحسب نصفا.",
+  "en": "What you have not assessed counts as not met, and partly met counts as half."
+ },
+ "left": {
+  "ar": "باق عليك",
+  "en": "Still open"
+ },
+ "first": {
+  "ar": "ابدأ بهذه",
+  "en": "Start with these"
+ },
+ "all_met": {
+  "ar": "أكملت الضوابط الملزمة، فاحفظ أدلتها وراجعها دوريا.",
+  "en": "You have met the mandatory controls. Keep the evidence and review it from time to time."
+ },
+ "plan_h": {
+  "ar": "ما بقي عليك مرتبا بالأولوية",
+  "en": "What is left, in order of priority"
+ },
+ "plan_p": {
+  "ar": "لم تنشر الهيئة موعدا نهائيا، والترتيب والمدد هنا اقتراح منا يبدأ بما يوقف أكثر الهجمات.",
+  "en": "The NCA has published no deadline. The order and the periods are our suggestion and start with what stops most attacks."
+ },
+ "start": {
+  "ar": "تاريخ البدء",
+  "en": "Start date"
+ },
+ "stage_1": {
+  "ar": "المرحلة الأولى، في 30 يوما",
+  "en": "Stage one, within 30 days"
+ },
+ "stage_2": {
+  "ar": "المرحلة الثانية، في 90 يوما",
+  "en": "Stage two, within 90 days"
+ },
+ "stage_3": {
+  "ar": "المرحلة الثالثة، في 180 يوما",
+  "en": "Stage three, within 180 days"
+ },
+ "due": {
+  "ar": "حتى {d}",
+  "en": "By {d}"
+ },
+ "stage_done": {
+  "ar": "لا شيء باق في هذه المرحلة.",
+  "en": "Nothing is left in this stage."
+ },
+ "docs_h": {
+  "ar": "مسودة لكل موضوع",
+  "en": "A draft for each topic"
+ },
+ "docs_p": {
+  "ar": "يطلب الضابط الأول في معظم المواضيع متطلبات مكتوبة ومعتمدة، وهذه مسودتها بصيغة Word وفيها اسم جهتك وجداول المسؤولين والاعتماد.",
+  "en": "In most topics the first control asks for written, approved requirements. This is the draft in Word, with the name of your entity and tables for owners and approval."
+ },
+ "entity": {
+  "ar": "اسم الجهة كما يظهر في المستندات",
+  "en": "Entity name, as it appears in the documents"
+ },
+ "all_docs": {
+  "ar": "نزل المسودات الملزمة كلها",
+  "en": "Download every mandatory draft"
+ },
+ "word": {
+  "ar": "Word",
+  "en": "Word"
+ },
+ "rep_h": {
+  "ar": "تقرير الجاهزية",
+  "en": "Readiness report"
+ },
+ "rep_for": {
+  "ar": "الجهة",
+  "en": "Entity"
+ },
+ "rep_cat": {
+  "ar": "الفئة",
+  "en": "Category"
+ },
+ "rep_date": {
+  "ar": "تاريخ التقرير",
+  "en": "Report date"
+ },
+ "rep_unset": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "print_plan": {
+  "ar": "اطبع الخطة",
+  "en": "Print the plan"
+ },
+ "print": {
+  "ar": "اطبع التقرير",
+  "en": "Print the report"
+ },
+ "save": {
+  "ar": "احفظ التقييم",
+  "en": "Save the assessment"
+ },
+ "open": {
+  "ar": "افتح تقييما محفوظا",
+  "en": "Open a saved assessment"
+ },
+ "csv": {
+  "ar": "نزل السجل لبرنامج Excel",
+  "en": "Download the register for Excel"
+ },
+ "clear": {
+  "ar": "امسح التقييم",
+  "en": "Clear the assessment"
+ },
+ "sure": {
+  "ar": "سيمسح كل ما كتبته من هذا الجهاز، فهل تريد المتابعة؟",
+  "en": "Everything you entered will be erased from this device. Continue?"
+ },
+ "cleared": {
+  "ar": "مسح التقييم",
+  "en": "Assessment cleared"
+ },
+ "opened": {
+  "ar": "فتح التقييم",
+  "en": "Assessment opened"
+ },
+ "saved": {
+  "ar": "حفظ الملف في التنزيلات",
+  "en": "File saved to your downloads"
+ },
+ "badfile": {
+  "ar": "هذا الملف ليس تقييما محفوظا من هذه الأداة.",
+  "en": "This file is not an assessment saved by this tool."
+ },
+ "c_control": {
+  "ar": "الضابط",
+  "en": "Control"
+ },
+ "c_topic": {
+  "ar": "الموضوع",
+  "en": "Topic"
+ },
+ "c_text": {
+  "ar": "المطلوب",
+  "en": "What it asks"
+ },
+ "c_page": {
+  "ar": "الصفحة",
+  "en": "Page"
+ },
+ "c_mand": {
+  "ar": "الإلزام",
+  "en": "Status"
+ },
+ "c_status": {
+  "ar": "حالتك",
+  "en": "Your result"
+ },
+ "c_owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "c_evidence": {
+  "ar": "الدليل",
+  "en": "Evidence"
+ },
+ "src_h": {
+  "ar": "من أين جاءت هذه المعلومات",
+  "en": "Where this comes from"
+ },
+ "src_1": {
+  "ar": "الأرقام والعناوين والصفحات والإلزام من الوثيقة العربية للهيئة، أما نص الضوابط هنا فصياغة مختصرة منا، والترجمة الإنجليزية غير رسمية.",
+  "en": "Numbers, titles, pages and mandatory marks follow the Arabic document of the NCA. The wording of the controls is our own summary, and the English is an unofficial translation."
+ },
+ "src_doc": {
+  "ar": "وثيقة الضوابط NCNICC-1:2025، ديسمبر 2025",
+  "en": "The controls, NCNICC-1:2025, December 2025"
+ },
+ "src_page": {
+  "ar": "صفحة الضوابط في موقع الهيئة",
+  "en": "The page of the controls on the NCA site"
+ },
+ "src_fine": {
+  "ar": "جدول المخالفات والعقوبات، أكتوبر 2026",
+  "en": "The schedule of violations and penalties, October 2026"
+ },
+ "fine_h": {
+  "ar": "غرامة عدم الالتزام",
+  "en": "The fine for not complying"
+ },
+ "fine_p": {
+  "ar": "يعد جدول الهيئة عدم الالتزام بضوابط القطاع الخاص مخالفة عالية الجسامة، وتختلف غرامتها بحجم المنشأة.",
+  "en": "The schedule of the NCA treats not complying with the private sector controls as a high severity violation. The fine depends on the size of the company."
+ },
+ "fine_size": {
+  "ar": "حجم المنشأة",
+  "en": "Company size"
+ },
+ "fine_from": {
+  "ar": "من",
+  "en": "From"
+ },
+ "fine_to": {
+  "ar": "إلى",
+  "en": "To"
+ },
+ "fine_unit": {
+  "ar": "المبالغ بالريال السعودي.",
+  "en": "Amounts are in Saudi riyals."
+ },
+ "size_1": {
+  "ar": "متناهية الصغر",
+  "en": "Micro"
+ },
+ "size_2": {
+  "ar": "صغيرة",
+  "en": "Small"
+ },
+ "size_3": {
+  "ar": "متوسطة",
+  "en": "Medium"
+ },
+ "size_4": {
+  "ar": "كبيرة",
+  "en": "Large"
+ },
+ "map_h": {
+  "ar": "ما يقابلها في الأطر الأخرى",
+  "en": "Related controls in other frameworks"
+ },
+ "map_p": {
+  "ar": "المقابلة من عملنا على مستوى الموضوع، وتساعدك إن كان لديك عمل سابق على أحد هذه الأطر.",
+  "en": "This mapping is our own work, by topic. It helps if you have already worked on one of these frameworks."
+ },
+ "private": {
+  "ar": "يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.",
+  "en": "What you enter stays in your browser and is sent nowhere."
+ },
+ "indep": {
+  "ar": "أداة مستقلة من عمل علي العنزي، لا صلة لها بالهيئة ولم تعتمدها.",
+  "en": "An independent tool by Ali AlEnezi. It has no link to the NCA and is not endorsed by it."
+ },
+ "code": {
+  "ar": "الكود على GitHub",
+  "en": "Code on GitHub"
+ },
+ "how": {
+  "ar": "شرح الأداة",
+  "en": "About the tool"
+ },
+ "theme": {
+  "ar": "غير المظهر",
+  "en": "Change the theme"
+ },
+ "skip": {
+  "ar": "انتقل إلى الضوابط",
+  "en": "Skip to the controls"
+ }
+}

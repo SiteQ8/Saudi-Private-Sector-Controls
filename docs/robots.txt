@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siteq8.github.io/Saudi-Private-Sector-Controls/sitemap.xml

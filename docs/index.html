@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ضوابط الأمن السيبراني للقطاع الخاص في السعودية</title>
+<meta name="description" content="اعرف الضوابط الملزمة لمنشأتك من NCNICC-1:2025، وقيمها ونزل مسوداتها. Find the Saudi private sector cybersecurity controls that bind your company, assess them and download the drafts.">
+<meta name="author" content="Ali AlEnezi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ضوابط الأمن السيبراني للقطاع الخاص في السعودية">
+<meta property="og:description" content="Saudi cybersecurity controls for the private sector, NCNICC-1:2025, in Arabic and English">
+<meta property="og:url" content="https://siteq8.github.io/Saudi-Private-Sector-Controls/">
+<meta property="og:image" content="https://siteq8.github.io/Saudi-Private-Sector-Controls/media/share-ar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://siteq8.github.io/Saudi-Private-Sector-Controls/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/guide.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#main">انتقل إلى الضوابط</a>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2h28v28H2zM5 5v22h22V5z"/><path fill="currentColor" d="M8 11h13v13H8z"/></svg><p><b id="t-title"></b><span id="t-edition"></span></p></div>
+  <nav class="tools">
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">شرح الأداة</span><span data-l="en" lang="en">About</span></a>
+    <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+    <button type="button" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+    <button type="button" id="lang"></button>
+  </nav>
+</header>
+<section class="open">
+  <div class="size" id="size">
+    <h1 id="ask"></h1>
+    <p id="lead"></p>
+    <div class="fields">
+      <label><span id="l-emp"></span><input id="employees" type="number" inputmode="numeric" min="0" step="1"></label>
+      <label><span id="l-rev"></span><input id="revenue" type="number" inputmode="decimal" min="0" step="any"></label>
+    </div>
+    <label class="tick"><input type="checkbox" id="critical"><span id="l-crit"></span></label>
+  </div>
+  <div class="answer" id="answer" aria-live="polite"></div>
+  <div class="band" id="band"></div>
+</section>
+<div class="tabs" id="tabs" role="tablist"></div>
+<main id="main" tabindex="-1"></main>
+<footer class="foot"><p id="f-1"></p><p id="f-2"></p><p><a id="f-code" href="https://github.com/SiteQ8/Saudi-Private-Sector-Controls"></a><a href="https://github.3li.info/">github.3li.info</a></p></footer>
+<div id="flash" role="status"></div>
+<noscript><p class="nojs">تحتاج الأداة إلى JavaScript. The tool needs JavaScript.</p></noscript>
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="nt">
+  <div class="sq-in">
+    <h2 id="nt"><span data-l="ar" lang="ar">أداة مستقلة تساعدك على الاستعداد</span><span data-l="en" lang="en">An independent tool to help you prepare</span></h2>
+    <p><span data-l="ar" lang="ar">نص الضوابط هنا صياغة مختصرة منا، والنص المعتمد هو وثيقة الهيئة الوطنية للأمن السيبراني بالعربية، ونتيجتك لا تعد شهادة التزام.</span><span data-l="en" lang="en">The wording of the controls here is our own summary. The text that counts is the Arabic document of the National Cybersecurity Authority, and your result is not a certificate of compliance.</span></p>
+    <p><span data-l="ar" lang="ar">يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.</span><span data-l="en" lang="en">What you enter stays in your browser and is sent nowhere.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter><span data-l="ar" lang="ar">ابدأ</span><span data-l="en" lang="en">Start</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar">خذني في جولة</span><span data-l="en" lang="en">Show me around</span></button>
+      <button type="button" class="sq-text" data-sq-lang><span data-l="ar" lang="en">English</span><span data-l="en" lang="ar">العربية</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة | Tour">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#size" hidden><h2><span data-l="ar" lang="ar">حجم منشأتك</span><span data-l="en" lang="en">The size of your company</span></h2><p><span data-l="ar" lang="ar">عدد الموظفين أو الإيراد يحدد فئتك وما يلزمك من الضوابط.</span><span data-l="en" lang="en">Your staff or revenue decides your category and the controls that bind you.</span></p></div>
+      <div class="sq-step" data-at="#band" hidden><h2><span data-l="ar" lang="ar">الضوابط في صورة واحدة</span><span data-l="en" lang="en">The controls in one picture</span></h2><p><span data-l="ar" lang="ar">المربع المحدد ملزم لك والنقطة موصى بها، واضغط على أي عمود لتفتح موضوعه.</span><span data-l="en" lang="en">An outlined square is mandatory for you and a dot is recommended. Press a column to open its topic.</span></p></div>
+      <div class="sq-step" data-at="#rows" hidden><h2><span data-l="ar" lang="ar">التقييم</span><span data-l="en" lang="en">The assessment</span></h2><p><span data-l="ar" lang="ar">افتح الموضوع وحدد حالة كل ضابط واكتب مكان الدليل والمسؤول عنه.</span><span data-l="en" lang="en">Open a topic, set the result of each control, and note where the evidence is and who owns it.</span></p></div>
+      <div class="sq-step" data-at="#tab-docs" hidden><h2><span data-l="ar" lang="ar">المسودات</span><span data-l="en" lang="en">The drafts</span></h2><p><span data-l="ar" lang="ar">ملف Word لكل موضوع، فيه المتطلبات وجداول المسؤولين والاعتماد.</span><span data-l="en" lang="en">A Word file for each topic, with the requirements and tables for owners and approval.</span></p></div>
+      <div class="sq-step" data-at="#tab-report" hidden><h2><span data-l="ar" lang="ar">التقرير</span><span data-l="en" lang="en">The report</span></h2><p><span data-l="ar" lang="ar">اطبع النتيجة للإدارة، أو احفظ تقييمك في ملف لتكمله لاحقا.</span><span data-l="en" lang="en">Print the result for management, or save your assessment to a file and continue later.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar">التالي</span><span data-l="en" lang="en">Next</span></span><span class="last"><span data-l="ar" lang="ar">إنهاء</span><span data-l="en" lang="en">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar">السابق</span><span data-l="en" lang="en">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar">إنهاء الجولة</span><span data-l="en" lang="en">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="assets/guide.js" data-key="ncnicc-notice" defer></script>
+</body>
+</html>

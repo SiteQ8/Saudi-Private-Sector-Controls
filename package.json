@@ -1,0 +1,19 @@
+{
+  "name": "saudi-private-sector-controls",
+  "version": "1.0.0",
+  "description": "Readiness toolkit for the Saudi cybersecurity controls for private sector entities outside critical national infrastructure, NCNICC-1:2025, in Arabic and English",
+  "type": "module",
+  "bin": { "saudi-private-sector-controls": "bin/cli.mjs" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/build.mjs --check && node --test test/*.test.mjs",
+    "start": "node bin/cli.mjs serve"
+  },
+  "files": ["bin", "src", "data", "docs", "LICENSE", "NOTICE.md"],
+  "engines": { "node": ">=18" },
+  "author": "Ali AlEnezi (https://3li.info)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/SiteQ8/Saudi-Private-Sector-Controls.git" },
+  "homepage": "https://siteq8.github.io/Saudi-Private-Sector-Controls/"
+}
