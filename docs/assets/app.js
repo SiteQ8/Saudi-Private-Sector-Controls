@@ -169,7 +169,7 @@ function view(k, move) {
   tab = k;
   $$('#tabs button').forEach((b) => { const on = b.dataset.tab === k; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
   VIEWS[k]();
-  if (move) { history.replaceState(null, '', `#${k}`); if ($('#tabs').getBoundingClientRect().top <= 0) scrollTo({ top: $('#tabs').offsetTop }); }
+  if (move) { history.replaceState(null, '', `#${k}`); if ($('#tabs').getBoundingClientRect().top <= 0) scrollTo({ top: $('#main').getBoundingClientRect().top + scrollY - $('#tabs').offsetHeight }); }
 }
 function redraw(focus) {
   refresh(); side();
